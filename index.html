@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#117 Conference Page — Intermediate</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header>
+<svg width="64" height="64" viewBox="0 0 64 64" aria-label="logo"><rect width="64" height="64" rx="10" fill="#c9a44c"/><path d="M14 46V20l18 14 18-14v26" fill="none" stroke="#14231c" stroke-width="5"/></svg>
+<div><span class="badge">#117 · Intermediate</span><h1>Conference Page</h1><p class="sub">DevSummit 2027 — a sample conference site. Speakers, schedule and venue below are <b>sample data</b>, not a real event.</p></div>
+</header>
+<main>
+<p class="note">Sample / demo content only. Registration is stored only in this browser (localStorage); nothing is sent anywhere.</p>
+<h2>Starts in</h2><div class="count" id="count" aria-live="polite"></div>
+<h2>Schedule</h2>
+<div class="tabs" id="tabs"></div>
+<div id="sched"></div>
+<h2>Speakers <small>(sample)</small></h2>
+<input id="spSearch" type="search" placeholder="Search speakers or topics…" aria-label="Search speakers">
+<div class="grid" id="speakers" style="margin-top:14px"></div>
+<h2>Register</h2>
+<form id="reg" novalidate>
+<label>Full name <input id="rName" autocomplete="name"></label>
+<label>Email <input id="rEmail" type="email" autocomplete="email"></label>
+<label>Ticket <select id="rTicket"><option value="">Choose…</option><option>General — ₹2,999</option><option>Student — ₹999</option><option>VIP — ₹7,999</option></select></label>
+<label>Seats <input id="rSeats" type="number" min="1" max="10" value="1"></label>
+<div class="err" id="rErr"></div><div class="ok" id="rOk"></div>
+<button class="cta" type="submit">Register (local only)</button>
+</form>
+<div id="myReg"></div>
+<h2>FAQ</h2><div id="faq"></div>
+</main>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script></body></html>
